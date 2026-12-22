@@ -1,0 +1,11 @@
+Anthropic is an AI safety company founded in 2021. 
+The company was founded by Dario Amodei and Daniela Amodei, 
+along with other former OpenAI researchers.
+
+Anthropic's main AI assistant is called Claude. 
+Claude is designed to be helpful, harmless, and honest.
+Claude can help with writing, coding, analysis, and answering questions.
+
+Anthropic raised over 7 billion dollars in funding.
+The company is headquartered in San Francisco, California.
+Anthropic focuses heavily on AI safety research.
