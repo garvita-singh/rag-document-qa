@@ -1,9 +1,14 @@
 from google import genai
 import chromadb
 import os
+from dotenv import load_dotenv
 
-# Setup Gemini (for answer generation only)
-GEMINI_API_KEY = "AQ.Ab8RN6LcoFGnlx_wzux_y8Ph-KK3Nv9lj_c7u4yJDYJKkz51Hg"
+load_dotenv()
+
+# Setup Gemini
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+if not GEMINI_API_KEY:
+    raise ValueError("GEMINI_API_KEY is not configured")
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 # Setup Chroma — uses built-in local embedding model automatically
